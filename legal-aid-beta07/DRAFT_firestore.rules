@@ -1,0 +1,67 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // 0. Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helpers
+    function isSignedIn() { return request.auth != null; }
+    function isValidId(id) { return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$'); }
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+    
+    // Role Helpers (Assuming a 'users' collection for roles)
+    function getUserData() { return get(/databases/$(database)/documents/users/$(request.auth.uid)).data; }
+    function isManager() { return isSignedIn() && getUserData().role == 'manager'; }
+    function isLawyer() { return isSignedIn() && (getUserData().role == 'lawyer' || isManager()); }
+    function isVolunteer() { return isSignedIn() && (getUserData().role == 'volunteer' || isLawyer()); }
+
+    // Validation Blueprints
+    function isValidIntake(data) {
+      return data.fullName is string && data.fullName.size() <= 100 &&
+             data.reasonForVisit is string && data.reasonForVisit.size() <= 2000 &&
+             data.status in ['open', 'pending', 'closed'] &&
+             data.createdAt == request.time;
+    }
+
+    // 1. Intakes Collection
+    match /intakes/{intakeId} {
+      allow get: if isSignedIn();
+      allow list: if isSignedIn() && (isManager() || resource.data.createdBy == request.auth.uid);
+      
+      allow create: if isSignedIn() && isValidIntake(incoming()) && incoming().createdBy == request.auth.uid;
+      
+      allow update: if (
+        isLawyer() && isValidIntake(incoming()) && (
+          // Action: Edit info
+          (incoming().diff(existing()).affectedKeys().hasOnly(['fullName', 'reasonForVisit', 'priority', 'status', 'deadline'])) ||
+          // Action: Close case
+          (incoming().status == 'closed' && incoming().diff(existing()).affectedKeys().hasOnly(['status']))
+        )
+      ) || (
+        isVolunteer() && isValidIntake(incoming()) && 
+        incoming().diff(existing()).affectedKeys().hasOnly(['priority', 'howHeard'])
+      );
+    }
+
+    // 2. Documents Subcollection
+    match /intakes/{intakeId}/documents/{docId} {
+      allow read: if isSignedIn();
+      
+      allow create: if isVolunteer() && 
+                    exists(/databases/$(database)/documents/intakes/$(intakeId)) &&
+                    incoming().intakeId == intakeId;
+                    
+      allow delete: if isLawyer();
+    }
+
+    // 3. Audit Logs (Manager Only)
+    match /logs/{logId} {
+      allow read: if isManager();
+      allow create: if isSignedIn(); // Logged by system interactions
+    }
+  }
+}

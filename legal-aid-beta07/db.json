@@ -1,0 +1,689 @@
+{
+  "intakes": [
+    {
+      "id": "1",
+      "fullName": "Maria Garcia",
+      "dateOfBirth": "1985-06-12",
+      "currentAddress": "124 E 115th St, Harlem Shelter, NY 10029",
+      "phone": "+1 (917) 555-0129",
+      "email": "maria.garcia@elbarrio.net",
+      "whatsapp": "+503 7112-9988",
+      "emergencyContact": "Jose Garcia (Brother) - jose@garcia.com",
+      "preferredLanguage": "Spanish",
+      "otherLanguages": "English (basic)",
+      "needLegalAssistance": "Yes, Asylum prep",
+      "hadUSLawyer": "No, never",
+      "howHeard": "Community Center Reference",
+      "countryOfOrigin": "El Salvador",
+      "aNumber": "A-214-567-890",
+      "hasAppointment": "Yes, ICE check-in at Federal Plaza on 2026-06-15",
+      "dateOfEntry": "2026-01-10",
+      "asylumCategories": [
+        "Nationality",
+        "Membership in a particular social group"
+      ],
+      "otherServices": "Need food support, English classes",
+      "isGuestIntake": false,
+      "additionalNotes": "Fears immediate return after threats in San Salvador.",
+      "createdAt": "2026-05-21T10:00:00Z",
+      "driveFolderId": "mock-folder-maria",
+      "status": "open",
+      "priority": "high",
+      "hearingDate": "2026-08-14",
+      "nextDeadline": "2026-07-10",
+      "deadlineNote": "I-589 hearing \u2014 submit declaration 30 days before"
+    },
+    {
+      "id": "2",
+      "fullName": "Ahmed Hassan",
+      "dateOfBirth": "1992-03-24",
+      "currentAddress": "East Harlem Community Center Guest Dorm",
+      "phone": "+1 (347) 555-8319",
+      "email": "ahmed.hassan@mail.com",
+      "whatsapp": "+20 100 293 1122",
+      "emergencyContact": "Fatima Hassan (Sister) - fatima@hassan.eg",
+      "preferredLanguage": "Arabic",
+      "otherLanguages": "French, English",
+      "needLegalAssistance": "Yes, Work Authorization issues",
+      "hadUSLawyer": "Yes, in 2024",
+      "howHeard": "Friend Referral",
+      "countryOfOrigin": "Egypt",
+      "aNumber": "N-9883192",
+      "hasAppointment": "No",
+      "dateOfEntry": "2024-11-20",
+      "asylumCategories": [
+        "Political opinion"
+      ],
+      "otherServices": "Job placement assistance",
+      "isGuestIntake": false,
+      "additionalNotes": "Has pending asylum application for 6 months.",
+      "createdAt": "2026-05-20T14:30:00Z",
+      "driveFolderId": "mock-folder-ahmed",
+      "status": "pending",
+      "priority": "medium",
+      "hearingDate": "",
+      "nextDeadline": "2026-06-28",
+      "deadlineNote": "EAD renewal window opens"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc1",
+      "intakeId": "1",
+      "name": "Passport_Copy.pdf",
+      "type": "PDF",
+      "tags": [
+        "ID"
+      ],
+      "status": "processed",
+      "createdAt": "2026-05-21T10:15:00Z",
+      "extractedText": "PASSPORT OF THE REPUBLIC OF EL SALVADOR. Born: 12 June 1985. Name: MARIA GARCIA. Issue Date: 10 Jan 2023. Passport Number: P231849A. Verified identifying standard number: A-214-567-890. Verified on 21 May 2026.",
+      "uniqueIdentifier": "A-214-567-890",
+      "subjectHeading": "EL SALVADOR TRAVEL PASSPORT"
+    },
+    {
+      "id": "doc2",
+      "intakeId": "1",
+      "name": "NTA_Notice_to_Appear.pdf",
+      "type": "PDF",
+      "tags": [
+        "Court Order"
+      ],
+      "status": "to_be_reviewed",
+      "createdAt": "2026-05-21T11:00:00Z",
+      "extractedText": "U.S. DEPARTMENT OF HOMELAND SECURITY. Notice to Appear. File No. A-214-567-890. Court date set for 15 June 2026 at Executive Office for Immigration Review (EOIR). Subject Heading: REMOVAL PROCEEDINGS DETERMINATION.",
+      "uniqueIdentifier": "A-214-567-890",
+      "subjectHeading": "NOTICE TO APPEAR (USCIS)"
+    }
+  ],
+  "processNotes": [
+    {
+      "id": "note1",
+      "intakeId": "1",
+      "author": "Attorney Jennifer Lopez",
+      "authorRole": "Manager",
+      "date": "2026-05-21T11:30:00Z",
+      "gleanedInfo": "Applicant has threat letters from local gangs in Soyapango.",
+      "done": "Completed scanning and OCR tagging of primary passport.",
+      "remains": "Draft Form I-589 with detailed persecution statement details.",
+      "nextUserNotes": "Please check if she brought the original police declaration during her next visit on Friday."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task1",
+      "intakeId": "1",
+      "title": "Draft Asylum Declaration",
+      "assignedTo": "Staff Attorney Lopez",
+      "dueDate": "2026-06-05",
+      "status": "in_progress",
+      "instructionFileLink": "Link to Template: Form I-589 Asylum Statement",
+      "description": "Summarize gang threats in Soyapango. Guide applicant through the timeline.",
+      "createdAt": "2026-05-21T11:45:00Z"
+    },
+    {
+      "id": "task2",
+      "intakeId": "1",
+      "title": "File Habeas for Federal Plaza",
+      "assignedTo": "Volunteer Advocate Smith",
+      "dueDate": "2026-06-12",
+      "status": "todo",
+      "instructionFileLink": "Link to Template: Habeas Corpus Petition (Federal Plaza Check-In)",
+      "description": "Habeas petition needs matching Federal Plaza case ID number verify.",
+      "createdAt": "2026-05-21T11:50:00Z"
+    }
+  ],
+  "checklists": [
+    {
+      "id": "chk1-1",
+      "intakeId": "1",
+      "label": "Retrieve clear passport scan / identification copy",
+      "completed": true,
+      "completedBy": "volunteer",
+      "completedAt": "2026-05-21T10:15:00Z"
+    },
+    {
+      "id": "chk1-2",
+      "intakeId": "1",
+      "label": "Establish Google Drive Sync Case Directory",
+      "completed": true,
+      "completedBy": "system",
+      "completedAt": "2026-05-21T10:00:22Z"
+    },
+    {
+      "id": "chk1-3",
+      "intakeId": "1",
+      "label": "Review immigration hearing schedules & dates",
+      "completed": false,
+      "completedBy": "",
+      "completedAt": ""
+    },
+    {
+      "id": "chk1-4",
+      "intakeId": "1",
+      "label": "Confirm ICE check-in address (Habeas warning if 26 Federal Plaza)",
+      "completed": true,
+      "completedBy": "volunteer",
+      "completedAt": "2026-05-21T11:00:00Z"
+    },
+    {
+      "id": "chk1-5",
+      "intakeId": "1",
+      "label": "Draft Form I-589 Asylum claim declaration details",
+      "completed": false,
+      "completedBy": "",
+      "completedAt": ""
+    },
+    {
+      "id": "chk2-1",
+      "intakeId": "2",
+      "label": "Acquire passport copy",
+      "completed": false,
+      "completedBy": "",
+      "completedAt": ""
+    },
+    {
+      "id": "chk2-2",
+      "intakeId": "2",
+      "label": "Determine parole (c)(11) eligibility criteria dates",
+      "completed": true,
+      "completedBy": "lawyer",
+      "completedAt": "2026-05-20T15:00:00Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "temp-i589",
+      "name": "Form I-589 Asylum Statement",
+      "category": "Asylum Application",
+      "content": "DECLARATION OF APPLICANT [NEIGHBOR_NAME]\nIn support of Form I-589, Application for Asylum and for Withholding of Removal.\n\nMy name is [NEIGHBOR_NAME]. I was born on [DATE_OF_BIRTH] in [COUNTRY_OF_ORIGIN].\n\nI am requesting asylum because I fear persecution in my country of origin on account of: [ASYLUM_CATEGORIES].\n\nSTATEMENT OF FACTS:\n[DESCRIBE_PERSECUTION_FACTS]\n\nI declare under penalty of perjury under the laws of the United States of America that the foregoing is true and correct.\n\nSigned: ____________________\nDate: [CURRENT_DATE]",
+      "instructionFolderLink": "Instructions: Ensure all questions regarding race, religion, nationality, PSG, or political opinion are answered. Cross-reference with USCIS Form I-589 instruction PDF."
+    },
+    {
+      "id": "temp-habeas",
+      "name": "Habeas Corpus Petition (Federal Plaza Check-In)",
+      "category": "Court Hearing Assistance",
+      "content": "UNITED STATES DISTRICT COURT\nFOR THE SOUTHERN DISTRICT OF NEW YORK\n\nIn the Matter of the Petition of [NEIGHBOR_NAME] for Writ of Habeas Corpus.\n\nPETITION FOR WRIT OF HABEAS CORPUS\n\n1. Petitioner [NEIGHBOR_NAME] (A-Number: [A_NUMBER]) is currently scheduled for an ICE check-in at Federal Plaza on [ICE_DATE].\n2. There is immediate risk of detention without adequate administrative process.\n3. Petitioner entered the country on [DATE_OF_ENTRY].\n\nWHEREFORE, Petitioner respectfully requests that this Court issue a Writ of Habeas Corpus.\n\nDated: [CURRENT_DATE]\nSubmitted by: El Barrio Angels Volunteer Advocates",
+      "instructionFolderLink": "High Alert: If the check-in is at Federal Plaza, file this immediately to prevent summary deportation. Do not delay."
+    },
+    {
+      "id": "temp-i765",
+      "name": "Form I-765 Work Authorization Worksheet",
+      "category": "Employment Document",
+      "content": "EL BARRIO ANGELS - WORK AUTHORIZATION BOOTSTRAPPER\n\nApplicant: [NEIGHBOR_NAME]\nDOB: [DATE_OF_BIRTH]\nA-Number: [A_NUMBER]\n\nELIGIBILITY CATEGORY KEY:\n- Asylum Pending (c)(8)\n- Humanitarian Parole (c)(11)\n\nSupporting facts and date of entry: [DATE_OF_ENTRY]\nAdditional notes verified: [ADDITIONAL_NOTES]",
+      "instructionFolderLink": "Guidance: Verify that 180 days have elapsed since filing I-589 if using Category (c)(8). Check Parole entry dates for I-94 matches."
+    }
+  ],
+  "neighborsTemplates": [
+    {
+      "id": "ntemp-1",
+      "intakeId": "1",
+      "templateId": "temp-i589",
+      "name": "Form I-589 Asylum Statement (Maria Garcia Copy)",
+      "content": "DECLARATION OF APPLICANT MARIA GARCIA\nIn support of Form I-589, Application for Asylum and for Withholding of Removal.\n\nMy name is MARIA GARCIA. I was born on 1985-06-12 in El Salvador.\n\nI am requesting asylum because I fear persecution in my country of origin on account of: Nationality, Membership in a particular social group.\n\nSTATEMENT OF FACTS:\nAt El Salvador, gang factions threatened our family business...\n\nI declare under penalty of perjury under the laws of the United States of America that the foregoing is true and correct.\n\nSigned: ____________________\nDate: 2026-05-22",
+      "lastEditedBy": "Staff Attorney Lopez",
+      "lastEditedAt": "2026-05-22T10:00:00Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log1",
+      "type": "system_started",
+      "userId": "system",
+      "targetId": "global",
+      "timestamp": "2026-05-21T17:20:00Z"
+    }
+  ],
+  "slack": {
+    "webhookUrl": "",
+    "enabled": false
+  },
+  "settings": {
+    "isGoogleDriveConnected": false,
+    "googleDriveRootFolderId": "root-legal-aid-drive",
+    "defaultNeighborFolderId": "root-legal-aid-drive/neighbors",
+    "defaultTemplatesFolderId": "root-legal-aid-drive/templates",
+    "defaultInstructionsFolderId": "root-legal-aid-drive/instructions",
+    "kioskServiceCards": [
+      {
+        "id": "legal-aid",
+        "label": "Immigration Legal Aid",
+        "description": "Asylum, work authorization, deportation defense, family petitions",
+        "icon": "\u2696\ufe0f",
+        "color": "indigo",
+        "active": true,
+        "order": 0,
+        "routesTo": "legal",
+        "translations": {
+          "SP": "Ayuda Legal de Inmigraci\u00f3n",
+          "FR": "Aide Juridique en Immigration",
+          "HT": "\u00c8d Legal Imigrasyon",
+          "AR": "\u0627\u0644\u0645\u0633\u0627\u0639\u062f\u0629 \u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a\u0629 \u0644\u0644\u0647\u062c\u0631\u0629"
+        }
+      },
+      {
+        "id": "housing",
+        "label": "Housing Advocacy & Support",
+        "description": "Emergency shelter, eviction defense, housing referrals, tenant rights",
+        "icon": "\ud83c\udfe0",
+        "color": "teal",
+        "active": true,
+        "order": 1,
+        "routesTo": "social",
+        "translations": {
+          "SP": "Apoyo y Defensa de Vivienda",
+          "FR": "Aide au Logement et D\u00e9fense des Droits",
+          "HT": "Defans Lojman ak Soutyen",
+          "AR": "\u0627\u0644\u0645\u0646\u0627\u0635\u0631\u0629 \u0648\u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0633\u0643\u0646\u064a"
+        }
+      },
+      {
+        "id": "social-services",
+        "label": "Social Services & Care",
+        "description": "Case management, crisis relief, food security, mental health referrals",
+        "icon": "\ud83e\udd1d",
+        "color": "emerald",
+        "active": true,
+        "order": 2,
+        "routesTo": "social",
+        "translations": {
+          "SP": "Servicios Sociales y Coordinaci\u00f3n de Atenci\u00f3n",
+          "FR": "Services Sociaux et Coordination des Soins",
+          "HT": "S\u00e8vis Sosyal ak Swen",
+          "AR": "\u0627\u0644\u062e\u062f\u0645\u0627\u062a \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a\u0629 \u0648\u062a\u0646\u0633\u064a\u0642 \u0627\u0644\u0631\u0639\u0627\u064a\u0629"
+        }
+      },
+      {
+        "id": "english-lessons",
+        "label": "English Classes",
+        "description": "Adult ESOL courses, conversational English, literacy programs",
+        "icon": "\ud83d\udcda",
+        "color": "sky",
+        "active": true,
+        "order": 3,
+        "routesTo": "english",
+        "translations": {
+          "SP": "Clases de Ingl\u00e9s",
+          "FR": "Cours d'Anglais",
+          "HT": "Kou Angle",
+          "AR": "\u062f\u0631\u0648\u0633 \u0627\u0644\u0644\u063a\u0629 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629"
+        }
+      },
+      {
+        "id": "other",
+        "label": "Other Services",
+        "description": "Utility assistance, general queries, translation, community resources",
+        "icon": "\ud83c\udf1f",
+        "color": "purple",
+        "active": true,
+        "order": 4,
+        "routesTo": "checkin",
+        "translations": {
+          "SP": "Otros Servicios",
+          "FR": "Autres Services",
+          "HT": "L\u00f2t S\u00e8vis",
+          "AR": "\u062e\u062f\u0645\u0627\u062a \u0623\u062e\u0631\u0649"
+        }
+      }
+    ]
+  },
+  "staffUsers": [
+    {
+      "email": "tj2146@nyu.edu",
+      "name": "Staff Director (tj2146)",
+      "role": "director"
+    },
+    {
+      "email": "advocate@elbarrioangels.org",
+      "name": "Lead Staff Lawyer",
+      "role": "lawyer"
+    },
+    {
+      "email": "volunteer@elbarrioangels.org",
+      "name": "Volunteer Coordinator",
+      "role": "contributor"
+    }
+  ],
+  "staffSessions": {},
+  "bookmarks": [
+    {
+      "id": "bm1",
+      "title": "USCIS Form I-589 Filing Instructions",
+      "url": "https://www.uscis.gov/i-589",
+      "cachedContent": "Provides core instructions for Form I-589. Key details: Must file within 1 year of entry to the U.S. Mandatory submission of identity copying. Substantial documentation must back claims of political group or religion based threats.",
+      "category": "USCIS Guides",
+      "lastRefreshedAt": "2026-05-20T10:00:00Z"
+    },
+    {
+      "id": "bm2",
+      "title": "UNHCR Guidance on Social Groups in Central America",
+      "url": "https://www.unhcr.org/social-group-definitions",
+      "cachedContent": "UNHCR guidelines define particular social groups (PSG). Individuals targeted due to shared family ties, previous cooperative networks, or refusal to comply with domestic cartels qualify under PSG status.",
+      "category": "Country Conditions",
+      "lastRefreshedAt": "2026-05-21T12:00:00Z"
+    },
+    {
+      "id": "bm3",
+      "title": "Human Rights Watch Country Condition Reports: Venezuela",
+      "url": "https://www.hrw.org/world-report/venezuela",
+      "cachedContent": "Reports widespread corruption and systematic persecution of opposition advocates in Caracas. High risk of arbitrary detention and lack of domestic state protection.",
+      "category": "Country Conditions",
+      "lastRefreshedAt": "2026-05-25T09:15:00Z"
+    }
+  ],
+  "downloadLogs": [],
+  "teams": [
+    {
+      "id": "team1",
+      "name": "Grant Application 2026",
+      "purpose": "Federal Humanitarian Program Grant",
+      "createdAt": "2026-05-28T10:00:00Z",
+      "memberEmails": [
+        "tj2146@nyu.edu",
+        "advocate@elbarrioangels.org"
+      ]
+    },
+    {
+      "id": "team2",
+      "name": "Asylum Advocacy Task Force",
+      "purpose": "Drafting affidavits & court filings",
+      "createdAt": "2026-05-28T11:00:00Z",
+      "memberEmails": [
+        "volunteer@elbarrioangels.org",
+        "advocate@elbarrioangels.org"
+      ]
+    }
+  ],
+  "calendarEvents": [
+    {
+      "id": "ev1",
+      "title": "Asylum Hearing (Maria Garcia)",
+      "date": "2026-06-15",
+      "description": "ICE Check-in at federal Plaza",
+      "type": "neighbor",
+      "neighborId": "1",
+      "neighborName": "Maria Garcia",
+      "isCompleted": false
+    },
+    {
+      "id": "ev2",
+      "title": "Federal Grant Filing Deadline",
+      "date": "2026-07-01",
+      "description": "Submit standard budget proposal",
+      "type": "grant",
+      "isCompleted": false
+    }
+  ],
+  "userSchedules": [
+    {
+      "id": "sch1",
+      "email": "tj2146@nyu.edu",
+      "date": "2026-06-01",
+      "status": "in-person"
+    },
+    {
+      "id": "sch2",
+      "email": "advocate@elbarrioangels.org",
+      "date": "2026-06-01",
+      "status": "remote"
+    },
+    {
+      "id": "sch3",
+      "email": "volunteer@elbarrioangels.org",
+      "date": "2026-06-01",
+      "status": "unavailable"
+    }
+  ],
+  "centerConfig": {
+    "openDays": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "openHours": "09:00 - 17:00",
+    "deadlineNDaysBefore": 2,
+    "defaultProcessPeriods": [
+      {
+        "processName": "Post-ICE Hearing Check-in",
+        "daysOffset": 5,
+        "triggerOn": "hearingDate"
+      },
+      {
+        "processName": "Asylum Statement Prep",
+        "daysOffset": 30,
+        "triggerOn": "dateOfEntry"
+      }
+    ],
+    "designatedManagersToNotify": [
+      "tj2146@nyu.edu",
+      "advocate@elbarrioangels.org"
+    ]
+  },
+  "reviewDocSettings": {
+    "templateText": "[FULL_NAME], [COUNTRY_OF_ORIGIN], [A_NUMBER]\nProcess Notes: [PROCESS_NOTES]\nDeadlines: [FUTURE_DEADLINES]",
+    "fields": [
+      "fullName",
+      "countryOfOrigin",
+      "aNumber",
+      "processNotes",
+      "futureDeadlines"
+    ]
+  },
+  "reviewDocEntries": {},
+  "folderIndex": [
+    {
+      "intakeId": "1",
+      "fullName": "Maria Garcia",
+      "folderPath": "root-legal-aid-drive/neighbors/Maria_Garcia_Folder",
+      "asylumGrounds": [
+        "Nationality",
+        "Membership in a particular social group"
+      ],
+      "countryOfOrigin": "El Salvador",
+      "isRejectionOrRemoval": "None",
+      "createdAt": "2026-05-21T10:00:00Z",
+      "reviewed": false,
+      "reviewedBy": "",
+      "reviewedAt": ""
+    },
+    {
+      "intakeId": "2",
+      "fullName": "Ahmed Hassan",
+      "folderPath": "root-legal-aid-drive/neighbors/Ahmed_Hassan_Folder",
+      "asylumGrounds": [
+        "Political opinion"
+      ],
+      "countryOfOrigin": "Egypt",
+      "isRejectionOrRemoval": "None",
+      "createdAt": "2026-05-20T14:30:00Z",
+      "reviewed": false,
+      "reviewedBy": "",
+      "reviewedAt": ""
+    }
+  ],
+  "intakeFields": [
+    {
+      "id": "fullName",
+      "step": 1,
+      "label": "What is your full name? (First name - middle name - last name)",
+      "type": "short_answer",
+      "required": true,
+      "placeholder": "e.g. Maria Lucia Garcia"
+    },
+    {
+      "id": "currentAddress",
+      "step": 1,
+      "label": "What is your current address? (If a shelter address, consider mail services next door)",
+      "type": "short_answer",
+      "required": true,
+      "placeholder": "e.g. 124 E 115th St, Shelter, NY"
+    },
+    {
+      "id": "dateOfBirth",
+      "step": 1,
+      "label": "What is your date of birth?",
+      "type": "date",
+      "required": true,
+      "placeholder": "YYYY-MM-DD"
+    },
+    {
+      "id": "phone",
+      "step": 1,
+      "label": "What is your current phone number?",
+      "type": "phone",
+      "required": false,
+      "placeholder": "e.g. +1 555-0199"
+    },
+    {
+      "id": "email",
+      "step": 1,
+      "label": "What is your email address?",
+      "type": "email",
+      "required": false,
+      "placeholder": "yourname@example.com"
+    },
+    {
+      "id": "whatsapp",
+      "step": 1,
+      "label": "If you use Whatsapp or another app for communication, please share that contact.",
+      "type": "short_answer",
+      "required": false,
+      "placeholder": "WhatsApp phone number or handle"
+    },
+    {
+      "id": "emergencyContact",
+      "step": 1,
+      "label": "What is the name, relation, and phone number of your emergency contact?",
+      "type": "short_answer",
+      "required": false,
+      "placeholder": "Name, relation, phone"
+    },
+    {
+      "id": "preferredLanguage",
+      "step": 1,
+      "label": "What is your preferred language?",
+      "type": "dropdown",
+      "required": false,
+      "options": [
+        "English",
+        "Spanish",
+        "French",
+        "Haitian Creole",
+        "Arabic",
+        "Other"
+      ],
+      "placeholder": "-- Select --"
+    },
+    {
+      "id": "otherLanguages",
+      "step": 1,
+      "label": "What other languages do you speak? (separate by comma)",
+      "type": "short_answer",
+      "required": false,
+      "placeholder": "Other languages spoken"
+    },
+    {
+      "id": "countryOfOrigin",
+      "step": 2,
+      "label": "From where did you immigrate? (Country of Origin)",
+      "type": "short_answer",
+      "required": true,
+      "placeholder": "e.g. Venezuela, Colombia, Mauritania"
+    },
+    {
+      "id": "dateOfEntry",
+      "step": 2,
+      "label": "What date did you enter this country? (MM/DD/YYYY)",
+      "type": "date",
+      "required": false,
+      "placeholder": "YYYY-MM-DD"
+    },
+    {
+      "id": "aNumber",
+      "step": 2,
+      "label": "Do you have an A-number (Alien Registration Number)?",
+      "type": "short_answer",
+      "required": false,
+      "placeholder": "e.g. A999-999-999"
+    },
+    {
+      "id": "hasAppointment",
+      "step": 2,
+      "label": "Do you have an appointment for an immigration hearing or ICE check in?",
+      "type": "short_answer",
+      "required": false,
+      "placeholder": "Specify hearing details or state No"
+    },
+    {
+      "id": "asylumCategories",
+      "step": 3,
+      "label": "Under which category or categories do you plan to request asylum?",
+      "type": "checkboxes",
+      "required": false,
+      "options": [
+        "Race",
+        "Religion",
+        "Nationality",
+        "Membership in a particular social group",
+        "Political opinion"
+      ]
+    },
+    {
+      "id": "needLegalAssistance",
+      "step": 3,
+      "label": "Do you need legal assistance? If so, what is the issue?",
+      "type": "long_answer",
+      "required": true,
+      "placeholder": "Describe the main reason why you seek legal advice..."
+    },
+    {
+      "id": "hadUSLawyer",
+      "step": 3,
+      "label": "Have you ever had a lawyer in the United States?",
+      "type": "dropdown",
+      "required": false,
+      "options": [
+        "Yes",
+        "No",
+        "Unsure"
+      ]
+    },
+    {
+      "id": "otherServices",
+      "step": 3,
+      "label": "Are there other services you are seeking that are not listed on this form?",
+      "type": "long_answer",
+      "required": false,
+      "placeholder": "Need help with: Clothes, food pantry reference, computer access, housing resource referral..."
+    },
+    {
+      "id": "howHeard",
+      "step": 4,
+      "label": "How did you hear about El Barrio Angels?",
+      "type": "short_answer",
+      "required": false,
+      "placeholder": "e.g. Friend, flyer, sanctuary church, website"
+    },
+    {
+      "id": "additionalNotes",
+      "step": 4,
+      "label": "Additional requests or details about family members",
+      "type": "long_answer",
+      "required": false,
+      "placeholder": "Write family members names, specific timelines or other requests..."
+    }
+  ],
+  "socialCaseNotes": [],
+  "relationships": [],
+  "attendance": [],
+  "grantReports": [],
+  "migrationLog": {
+    "8": {
+      "appliedAt": "2026-06-02T00:00:00Z",
+      "title": "Meeting agendas, to-do lists, write-ahead log"
+    }
+  },
+  "schemaVersion": 8,
+  "meetingAgendas": [],
+  "recordChanges": {}
+}
